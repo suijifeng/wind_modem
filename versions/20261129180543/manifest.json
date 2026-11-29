@@ -1,0 +1,13 @@
+{
+  "vendor": "RG500L_RG620T",
+  "version": "20261129180543",
+  "notes": "初始化版本",
+  "force": false,
+  "packages": {
+    "arm64": {
+      "url": "https://raw.githubusercontent.com/suijifeng/wind_modem/RG500L_RG620T/versions/20261129180543/windserver-linux-arm64",
+      "sha256": "9a183444c82fec6df2ebdb5b318efa1b8e8a3d8322fd44d6e006cb6b99fec1ab",
+      "size": 11468924
+    }
+  }
+}
