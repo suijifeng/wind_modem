@@ -1,7 +1,20 @@
 {
   "vendor": "quectel",
-  "latest": "20261126200800",
+  "latest": "20261202172644",
   "versions": [
+    {
+      "vendor": "quectel",
+      "version": "20261202172644",
+      "notes": "修复UI",
+      "force": false,
+      "packages": {
+        "arm": {
+          "url": "https://raw.githubusercontent.com/suijifeng/wind_modem/quectel/versions/20261202172644/windserver-linux-arm",
+          "sha256": "9ed73cb4f498c13d92ccddb29f91a81f9836ff98832e9b7d21d9f94d7b7f3b0d",
+          "size": 11927676
+        }
+      }
+    },
     {
       "vendor": "quectel",
       "version": "20261126200800",
