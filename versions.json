@@ -1,0 +1,19 @@
+{
+  "vendor": "FG360_FG370",
+  "latest": "20261210145644",
+  "versions": [
+    {
+      "vendor": "FG360_FG370",
+      "version": "20261210145644",
+      "notes": "修复载波显示",
+      "force": false,
+      "packages": {
+        "arm64": {
+          "url": "https://raw.githubusercontent.com/suijifeng/wind_modem/FG360_FG370/versions/20261210145644/windserver-linux-arm64",
+          "sha256": "1fff70df5f63ea6aef2f09a7b42a7c891029ca8f581998cd2022bdfc864a428e",
+          "size": 12058748
+        }
+      }
+    }
+  ]
+}
