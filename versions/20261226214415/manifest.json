@@ -1,0 +1,14 @@
+{
+  "vendor": "qcom",
+  "version": "20261226214415",
+  "build_date": "20261226214549",
+  "notes": "锁小区后数据恢复，更新支持重定向及 jsDelivr 路由，无云端版",
+  "force": false,
+  "packages": {
+    "arm": {
+      "url": "https://raw.githubusercontent.com/suijifeng/wind_modem/qcom/versions/20261226214415/windserver-linux-arm",
+      "sha256": "6dd37ad0e1f773373a953fc0534a325d5ce9add7db80a3784e9fa11fda6472ad",
+      "size": 6531892
+    }
+  }
+}

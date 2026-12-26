@@ -1,7 +1,21 @@
 {
   "vendor": "qcom",
-  "latest": "20261128142641",
+  "latest": "20261226214415",
   "versions": [
+    {
+      "vendor": "qcom",
+      "version": "20261226214415",
+      "build_date": "20261226214549",
+      "notes": "锁小区后数据恢复，更新支持重定向及 jsDelivr 路由，无云端版",
+      "force": false,
+      "packages": {
+        "arm": {
+          "url": "https://raw.githubusercontent.com/suijifeng/wind_modem/qcom/versions/20261226214415/windserver-linux-arm",
+          "sha256": "6dd37ad0e1f773373a953fc0534a325d5ce9add7db80a3784e9fa11fda6472ad",
+          "size": 6531892
+        }
+      }
+    },
     {
       "vendor": "qcom",
       "version": "20261128142641",
@@ -38,19 +52,6 @@
           "url": "https://raw.githubusercontent.com/suijifeng/wind_modem/qcom/versions/20261124010134/windserver-linux-arm",
           "sha256": "9c03598af2efb6a2c7fdd24fa10bb233818aa42aa9511a3428c2b3c9905b2308",
           "size": 13762684
-        }
-      }
-    },
-    {
-      "vendor": "qcom",
-      "version": "20261123141825",
-      "notes": "修复载波数量显示",
-      "force": false,
-      "packages": {
-        "arm": {
-          "url": "https://raw.githubusercontent.com/suijifeng/wind_modem/qcom/versions/20261123141825/windserver-linux-arm",
-          "sha256": "a1c8a13b5ac3eac6031e7cb8fe023dbcd0c174055ee7f4ebc42848375815e3ea",
-          "size": 8165636
         }
       }
     }
