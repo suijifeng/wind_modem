@@ -1,0 +1,14 @@
+{
+  "vendor": "qcom",
+  "version": "20261227170522",
+  "build_date": "20261227170522",
+  "notes": "修复部分问题",
+  "force": false,
+  "packages": {
+    "arm": {
+      "url": "https://raw.githubusercontent.com/suijifeng/wind_modem/qcom/versions/20261227170522/windserver-linux-arm",
+      "sha256": "aab77807a8e132296edb04d16006b3531d34623b3458227748dacd1d64f02c9b",
+      "size": 8571492
+    }
+  }
+}

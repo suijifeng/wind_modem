@@ -1,7 +1,21 @@
 {
   "vendor": "qcom",
-  "latest": "20261227160921",
+  "latest": "20261227170522",
   "versions": [
+    {
+      "vendor": "qcom",
+      "version": "20261227170522",
+      "build_date": "20261227170522",
+      "notes": "修复部分问题",
+      "force": false,
+      "packages": {
+        "arm": {
+          "url": "https://raw.githubusercontent.com/suijifeng/wind_modem/qcom/versions/20261227170522/windserver-linux-arm",
+          "sha256": "aab77807a8e132296edb04d16006b3531d34623b3458227748dacd1d64f02c9b",
+          "size": 8571492
+        }
+      }
+    },
     {
       "vendor": "qcom",
       "version": "20261227160921",
@@ -41,19 +55,6 @@
           "url": "https://raw.githubusercontent.com/suijifeng/wind_modem/qcom/versions/20261226214415/windserver-linux-arm",
           "sha256": "6dd37ad0e1f773373a953fc0534a325d5ce9add7db80a3784e9fa11fda6472ad",
           "size": 6531892
-        }
-      }
-    },
-    {
-      "vendor": "qcom",
-      "version": "20261128142641",
-      "notes": "修复V6，添加USB模式切换",
-      "force": false,
-      "packages": {
-        "arm": {
-          "url": "https://raw.githubusercontent.com/suijifeng/wind_modem/qcom/versions/20261128142641/windserver-linux-arm",
-          "sha256": "4026d118447f8145b1a34ecc3db8d8e7f12a155e90c9744ec3d395cbc09f93c4",
-          "size": 14549116
         }
       }
     }
