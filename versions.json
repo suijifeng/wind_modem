@@ -1,7 +1,21 @@
 {
   "vendor": "qcom",
-  "latest": "20261226214415",
+  "latest": "20261227154750",
   "versions": [
+    {
+      "vendor": "qcom",
+      "version": "20261227154750",
+      "build_date": "20261227154750",
+      "notes": "修复已知问题",
+      "force": false,
+      "packages": {
+        "arm": {
+          "url": "https://raw.githubusercontent.com/suijifeng/wind_modem/qcom/versions/20261227154750/windserver-linux-arm",
+          "sha256": "6bcfebb4d8fb41a13e21c53f83b9e91f4e9a9cb89575ccf997289085b58b9bc8",
+          "size": 8565732
+        }
+      }
+    },
     {
       "vendor": "qcom",
       "version": "20261226214415",
@@ -39,19 +53,6 @@
           "url": "https://raw.githubusercontent.com/suijifeng/wind_modem/qcom/versions/20261128142030/windserver-linux-arm",
           "sha256": "0c5986138a5927259360fee8963036f82a1c28688f4f807b4104c8cbd1944f01",
           "size": 14549116
-        }
-      }
-    },
-    {
-      "vendor": "qcom",
-      "version": "20261124010134",
-      "notes": "修复一点BUG",
-      "force": false,
-      "packages": {
-        "arm": {
-          "url": "https://raw.githubusercontent.com/suijifeng/wind_modem/qcom/versions/20261124010134/windserver-linux-arm",
-          "sha256": "9c03598af2efb6a2c7fdd24fa10bb233818aa42aa9511a3428c2b3c9905b2308",
-          "size": 13762684
         }
       }
     }
