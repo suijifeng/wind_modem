@@ -8,7 +8,8 @@
     "arm": {
       "url": "https://raw.githubusercontent.com/suijifeng/wind_modem/qcom/versions/20261227170522/windserver-linux-arm",
       "sha256": "aab77807a8e132296edb04d16006b3531d34623b3458227748dacd1d64f02c9b",
-      "size": 8571492
+      "size": 8571492,
+      "signature": "c77a8116ac055d261cb41e9fd28765838bbc37eaa6686a7f63b16cc672b5f498e36716757a461187c0ad3125e9b4bd361fb544d4a7249dff7b41541151d77208"
     }
   }
 }

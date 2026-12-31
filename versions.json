@@ -12,7 +12,8 @@
         "arm": {
           "url": "https://raw.githubusercontent.com/suijifeng/wind_modem/qcom/versions/20261228215530/windserver-linux-arm",
           "sha256": "f31da8fa8b51b008f478fd6dcdf319dbcd723b7ce714c6fc9b1d557a1b91c99b",
-          "size": 8572164
+          "size": 8572164,
+          "signature": "166d29ce2968819c7d85b40ef2272efba76a4bbfbc16862ae29dd71218fb78ed1995843b41629f688398adc0c58e1b655e3d9b842b3e2d8a513ec2a5f0be8703"
         }
       }
     },
@@ -26,7 +27,8 @@
         "arm": {
           "url": "https://raw.githubusercontent.com/suijifeng/wind_modem/qcom/versions/20261227212443/windserver-linux-arm",
           "sha256": "58437817d929b9d168715749011ccbbe26192daa5089c76428798a46882617df",
-          "size": 8574708
+          "size": 8574708,
+          "signature": "b73a3e4d3f7eafc044623fe0d9e7ed915c4b3f93975edaa7575e86b78ac023d134d043820de0b2620dd9a5a17775558b2ec966abfd5eafb05c74bb3595dee900"
         }
       }
     },
@@ -40,7 +42,8 @@
         "arm": {
           "url": "https://raw.githubusercontent.com/suijifeng/wind_modem/qcom/versions/20261227170522/windserver-linux-arm",
           "sha256": "aab77807a8e132296edb04d16006b3531d34623b3458227748dacd1d64f02c9b",
-          "size": 8571492
+          "size": 8571492,
+          "signature": "c77a8116ac055d261cb41e9fd28765838bbc37eaa6686a7f63b16cc672b5f498e36716757a461187c0ad3125e9b4bd361fb544d4a7249dff7b41541151d77208"
         }
       }
     },
@@ -54,7 +57,8 @@
         "arm": {
           "url": "https://raw.githubusercontent.com/suijifeng/wind_modem/qcom/versions/20261227160921/windserver-linux-arm",
           "sha256": "fd73be59f1b098674edcd6b752efe53ba4c87c97b63d994089a3cbc4c3cbbc25",
-          "size": 8569460
+          "size": 8569460,
+          "signature": "50459175aa13879f06f303ffdd48c971edbff23dde4ec3a6ed07725b1864d5352fabdb90d2fcb1afe0930cd43ee4fda46772efc34bbffd3d617f610a96e59900"
         }
       }
     }
