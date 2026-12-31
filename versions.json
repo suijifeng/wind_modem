@@ -1,7 +1,22 @@
 {
   "vendor": "qcom",
-  "latest": "20261228215530",
+  "latest": "20261231152258",
   "versions": [
+    {
+      "vendor": "qcom",
+      "version": "20261231152258",
+      "build_date": "20261231152258",
+      "notes": "修复部分问题，添加新功能，祝各位元旦快乐",
+      "force": false,
+      "packages": {
+        "arm": {
+          "url": "https://raw.githubusercontent.com/suijifeng/wind_modem/qcom/versions/20261231152258/windserver-linux-arm",
+          "sha256": "7883b7cc64ad290863420919341580896cff9b6c4fd789d3ae63bffb1ece1f77",
+          "size": 4990580,
+          "signature": "925bf74d1e8f641b27f1e6c0d495924a26911ae386c3ed595c6864558c1f3af5553aaa337d4ebd18722b59dd0c8a807e6b3e4b7300397c17f13db3ce808b3608"
+        }
+      }
+    },
     {
       "vendor": "qcom",
       "version": "20261228215530",
@@ -44,21 +59,6 @@
           "sha256": "aab77807a8e132296edb04d16006b3531d34623b3458227748dacd1d64f02c9b",
           "size": 8571492,
           "signature": "c77a8116ac055d261cb41e9fd28765838bbc37eaa6686a7f63b16cc672b5f498e36716757a461187c0ad3125e9b4bd361fb544d4a7249dff7b41541151d77208"
-        }
-      }
-    },
-    {
-      "vendor": "qcom",
-      "version": "20261227160921",
-      "build_date": "20261227160921",
-      "notes": "修复离线更新（旧版本遇到更新失败请在线更新）",
-      "force": false,
-      "packages": {
-        "arm": {
-          "url": "https://raw.githubusercontent.com/suijifeng/wind_modem/qcom/versions/20261227160921/windserver-linux-arm",
-          "sha256": "fd73be59f1b098674edcd6b752efe53ba4c87c97b63d994089a3cbc4c3cbbc25",
-          "size": 8569460,
-          "signature": "50459175aa13879f06f303ffdd48c971edbff23dde4ec3a6ed07725b1864d5352fabdb90d2fcb1afe0930cd43ee4fda46772efc34bbffd3d617f610a96e59900"
         }
       }
     }
